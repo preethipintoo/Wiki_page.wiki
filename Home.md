@@ -50,3 +50,18 @@ Settings window opens with Appearance and About information.
 o	If your system is Dark theme, Calculator app appears in Dark theme.
 
 o	If your system is Light theme, Calculator app appears in Light theme
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[Contact Me: Email](mailto:preethipintoo@gmail.com)
