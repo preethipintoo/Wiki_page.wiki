@@ -1,6 +1,13 @@
 # The Calculator app
 Calculator app is used to perform calculations and it also has various converters used in conversions.
 
+
+# Table of Contents
+
+1.[Get started with the Calculator app](#Get-started-with-the-Calculator-app)
+
+2.[Set your calculator preferences](#Set-your-calculator-preferences)
+
 ## Get started with the Calculator app
 ![Components](https://github.com/preethipintoo/Wiki_page/blob/main/components.png)
 
