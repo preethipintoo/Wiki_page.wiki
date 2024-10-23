@@ -35,10 +35,18 @@ How to change theme in Calculator app:
 Settings window opens with Appearance and About information.
 4.	Select App theme.
 5.	Select the theme from the list Light, Dark, Use system setting.
+
 •	Light makes the Calculator app light theme as shown below. 
+
 ![](https://github.com/preethipintoo/Wiki_page/blob/main/light.png)
+
 •	Dark makes the Calculator app dark theme as shown below. 
+
+
 ![](https://github.com/preethipintoo/Wiki_page/blob/main/dark.png)
+
 •	Use system setting:
+
 o	If your system is Dark theme, Calculator app appears in Dark theme.
+
 o	If your system is Light theme, Calculator app appears in Light theme
