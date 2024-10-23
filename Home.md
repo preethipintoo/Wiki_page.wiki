@@ -38,7 +38,7 @@ Settings window opens with Appearance and About information.
 •	Light makes the Calculator app light theme as shown below. 
   
 •	Dark makes the Calculator app dark theme as shown below. 
-
+https://github.com/preethipintoo/Wiki_page/blob/main/dark.png
 •	Use system setting:
 o	If your system is Dark theme, Calculator app appears in Dark theme.
 o	If your system is Light theme, Calculator app appears in Light theme
