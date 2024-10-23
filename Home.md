@@ -2,7 +2,7 @@
 Calculator app is used to perform calculations and it also has various converters used in conversions.
 
 ## Get started with the Calculator app
-
+![Components](https://github.com/preethipintoo/Wiki_page/blob/main/components.png)
 
 **UI element** | **Description**
 -- | --
