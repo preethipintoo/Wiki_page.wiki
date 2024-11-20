@@ -20,9 +20,9 @@ The interface is intuitive, with easy-to-navigate menus and customizable options
 
 1.[Get started with the Calculator app](#Get-started-with-the-Calculator-app)
 
-2.[Navigate to the calculator menu](https://github.com/preethipintoo/Wiki_page/wiki/Home/_edit#_To_change_Calculator)
+2.[Navigate to the calculator menu](#To-change-calculator-type)
 
-3.[Navigate to the converter menu](https://github.com/preethipintoo/Wiki_page/wiki/Home/_edit#_To_change_Converter)
+3.[Navigate to the converter menu](#To-change-converter-type)
 
 4.[Set your calculator preferences](#Set-your-calculator-preferences)
 
